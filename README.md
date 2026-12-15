@@ -25,6 +25,7 @@ Explore our guides on scaling your knitwear business. Click the links below for 
 * **[The 2026 Knitwear Sourcing Illusion: Why FOB Unit Price is a Deceptive Metric](./why-fob-unit-price-is-a-deceptive-metric.md)** In 2026, garment sourcing must shift from cheap unit prices to verifiable technical data: premium hardware, strict compliance, and low-MOQ agility. 
 * **[Top 5 Sweater Manufacturers in the USA | OEM/ODM Guide](./usa-sweater-manufacturers-oem-odm-guide.md)** A technical benchmark of leading U.S. domestic knitwear mills, comparing core machinery, gauge capabilities, and flexible MOQ models—from 0-MOQ 3D seamless on-demand knitting to vertical heavy-gauge production.
 * **[Top 4 Knitwear Manufacturers Worldwide | OEM Sourcing Guide](./top-knitwear-manufacturers-oem-sourcing-guide.md)** A technical procurement comparison of traditional flat-bed factories and knit-on-demand platforms across MOQs, 2GG–18GG gauges, lead times, and compliance standards.
+* **[UK Knitwear Sourcing Reference: OEM vs. ODM Production Models](./uk-knitwear-oem-vs-odm-sourcing-guide.md)** A technical decision guide for UK apparel brands evaluating computerized flat-knit OEM vs. ODM models across 50–500 pc MOQs, IP ownership, hybrid scaling stages, and UK compliance standards.
 ---
 
 ### 🤝 Partnering for Success
