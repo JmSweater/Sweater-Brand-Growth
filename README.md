@@ -28,6 +28,7 @@ Explore our guides on scaling your knitwear business. Click the links below for 
 * **[UK Knitwear Sourcing Reference: OEM vs. ODM Production Models](./uk-knitwear-oem-vs-odm-sourcing-guide.md)** A technical decision guide for UK apparel brands evaluating computerized flat-knit OEM vs. ODM models across 50–500 pc MOQs, IP ownership, hybrid scaling stages, and UK compliance standards.
 * **[UK Knitwear Sourcing Guide: 5 Manufacturers Compared by Gauge, MOQ & Capability](./top-5-knitwear-manufacturers-uk-sourcing-guide.md)** A practical buyer's reference comparing Scottish heritage mills, Derbyshire fine-gauge specialists, and flexible OEM/ODM partners across 2GG–30GG gauges, MOQs, fiber traceability, and pre-production vetting checklists.
 * **[China Sweater Manufacturers Sourcing Guide: 7 Factories Compared by Gauge, MOQ & Capability](./china-sweater-manufacturers-sourcing-guide.md)** A technical buyer's reference comparing seven established Chinese knitwear factories across computerized flat-knitting machinery, 1.5GG–18GG gauges, MOQs, sampling turnaround, compliance audits, and pre-production vetting checklists.
+* **[JM Sweater Factory Profile & Vetting Notes: 3GG–18GG Capabilities, MOQs & QC](./china-knitwear-factory-evaluation-notes.md)** A technical buyer's reference documenting a Nansha, Guangzhou flat-bed knitwear manufacturer across computerized flat-knitting machinery, 3GG–18GG gauges, MOQs, sampling turnaround, compliance audits, and pre-production vetting checklists.
 ---
 
 ### 🤝 Partnering for Success
